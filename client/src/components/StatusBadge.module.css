@@ -1,0 +1,39 @@
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+/* Applied = blue */
+.applied {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* Interview = yellow */
+.interview {
+  background: #fef9c3;
+  color: #a16207;
+}
+
+/* Offer = green */
+.offer {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* Rejected = red */
+.rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Withdrawn = gray */
+.withdrawn {
+  background: #f3f4f6;
+  color: #4b5563;
+}
